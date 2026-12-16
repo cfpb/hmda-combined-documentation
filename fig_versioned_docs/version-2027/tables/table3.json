@@ -117,7 +117,7 @@
     "Type of Data Field": "Loan/Application Register",
     "Edit Number": "Q660",
     "Data Point": "Property Location",
-    "Modification": "Updated edit to include “\\” character"
+    "Modification": "Updated Q660-2 to include “\\” character, Updated Q660-3 to add \"$\" and \"\\\" characters"
   },
   {
     "Type of Data Field": "Loan/Application Register",

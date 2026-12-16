@@ -291,7 +291,7 @@
         "Edit ID": "Q660",
         "Data Point Name": "Property Location",
         "Affected Data Fields": "Street Address",
-        "Edit Description": "Please review the information below and update your file, if needed.   1) The Street Address reported is longer than 100 characters, which may indicate that more than one address was reported.   2) The reported Street Address includes the values: “;”, “&”, “\\”, or the word “and”, which may indicate that more than one address was reported.   3) The reported Street Address includes the values: ?, !, *, %, ^, @, [, ], {, } ,&lt;,&gt;,_, +, = or the word “tbd”, which may indicate that an invalid address was reported.   4) The reported Street Address contains either only numbers or only letters, which may indicate that an invalid Street Address was reported. Street Address should generally be alphanumeric, unless the reported value is \"Exempt\" or \"NA\"."
+        "Edit Description": "Please review the information below and update your file, if needed.   1) The Street Address reported is longer than 100 characters, which may indicate that more than one address was reported.   2) The reported Street Address includes the values: “;”, “&”, “\\”, or the word “and”, which may indicate that more than one address was reported.   3) The reported Street Address includes the values: ?, !, *, %, ^, @, [, ], {, } ,&lt;,&gt;,_, +, =, $, \\, or the word “tbd”, which may indicate that an invalid address was reported.   4) The reported Street Address contains either only numbers or only letters, which may indicate that an invalid Street Address was reported. Street Address should generally be alphanumeric, unless the reported value is \"Exempt\" or \"NA\"."
     },
     {
         "Edit ID": "Q661",
