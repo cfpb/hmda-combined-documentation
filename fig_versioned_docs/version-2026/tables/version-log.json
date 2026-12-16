@@ -1,4 +1,10 @@
 [
+    {
+    "Date": "December 2026",
+    "Version": "1.1",
+    "Section": "5",
+    "Changes": "<strong>1. Section 5.3, Table 5</strong><ul><li>Reinstated S303 for LEI cases</li></ul><strong>2. Section 5.3, Table 10</strong><ul><li>Updated Q303</li></ul>"
+  },
   {
     "Date": "October 2025",
     "Version": "1.0",

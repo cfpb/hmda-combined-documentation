@@ -1,5 +1,11 @@
 [
   {
+    "Type of Data Field": "Transmittal Sheet & Loan/Application Register",
+    "Edit Number": "S303",
+    "Data Point": "Legal Entity Identifier (LEI)",
+    "Modification": "Reinstated edit for LEI cases."
+  },
+  {
     "Type of Data Field": "Loan/Application Register",
     "Edit Number": "V695",
     "Data Point": "Mortgage Loan Originator NMLSR Identifier",
@@ -10,5 +16,11 @@
     "Edit Number": "Q621",
     "Data Point": "NMLSR ID",
     "Modification": "Removed edit due to redundancy with edit V695."
+  },
+  {
+    "Type of Data Field": "Transmittal Sheet",
+    "Edit Number": "Q303",
+    "Data Point": "Federal Agency; Federal Taxpayer Identification Number",
+    "Modification": "Updated edit to only account for Tax Identification Number and Federal Agency."
   }
 ]
