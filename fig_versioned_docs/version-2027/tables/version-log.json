@@ -1,4 +1,10 @@
 [
+    {
+    "Date": "December 2026",
+    "Version": "1.1",
+    "Section": "5",
+    "Changes": "<strong>Section 5.3, Table 7</strong><ul><li>Added \"$\" and \"\\\" characters to Q660-3</li></ul>"
+  },
   {
     "Date": "November 2026",
     "Version": "1.0",
