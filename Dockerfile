@@ -48,7 +48,7 @@ ARG NODE_EXTRA_CA_CERTS=/etc/ssl/certs/ca-certificates.crt
 
 # Temporary fix for CVE-2026-34182 (openssl < 3.5.7-r0)
 # More info at: GHE #5692
-RUN apk update && apk add --no-cache "openssl>=3.5.7-r0" "libssl3>=3.5.7-r0" "libcrypto3>=3.5.7-r0"
+RUN apk update && apk add --no-cache "libssl3>=3.5.10-r0" "zlib>=1.4-r0" "busybox>=1.37.0-r31"
 
 # Set the working directory to /app
 WORKDIR /app
