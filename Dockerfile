@@ -1,6 +1,6 @@
 ### Build Stage ###
 # Use node as the base image
-FROM node:24-alpine3.23 AS build-stage
+FROM node:24-alpine3.25 AS build-stage
 
 # Set the working directory to /app
 WORKDIR /app
@@ -42,12 +42,12 @@ RUN yarn build
 # RUN npm prune --production
 
 ### Run Stage ###
-FROM node:24-alpine3.23 AS run-stage
+FROM node:24-alpine3.25 AS run-stage
 COPY --from=build-stage  /app/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
 ARG NODE_EXTRA_CA_CERTS=/etc/ssl/certs/ca-certificates.crt
 
 # Security overrides
-RUN apk update && apk add --no-cache "libssl3>=3.5.10-r0" "zlib>=1.4-r0" "busybox>=1.37.0-r31"
+RUN apk update && apk add --no-cache "busybox>=1.38.0-r13"
 
 # Set the working directory to /app
 WORKDIR /app
