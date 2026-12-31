@@ -7,7 +7,7 @@ sidebar_position: 1
 ## HMDA Data Resubmission Window
 The collection window of HMDA Data submission and resubmission is a three year period starting on January 1 and ending December 31.
 
-<img src='/documentation/img/faq/data_collection_timeline.png' />
+<img src='/documentation/img/faq/data_collection_timeline_2027.png' />
 
 <br />
 <br />
@@ -56,7 +56,7 @@ If you need additional information to help get your file ready you can refer to 
 
 See below for information on HMDA 2027 Quarterly Filing period dates:
 
-![Quarterly Filing calendar](/img/filing/quarterly_filing.png)
+![Quarterly Filing calendar](/img/filing/quarterly_filing_2027.png)
 
 Quarterly HMDA data submissions are separated into three quarters.   
 
